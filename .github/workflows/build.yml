@@ -28,9 +28,9 @@ jobs:
 
       - name: Extract Android project
         run: |
-          test -f "UnnamedSO2-Android-no-YML.zip"
+          test -f "UnnamedSO2-Android-no-YML(3).zip"
           mkdir -p extracted-project
-          unzip -q "UnnamedSO2-Android-no-YML.zip" -d extracted-project
+          unzip -q "UnnamedSO2-Android-no-YML(3).zip" -d extracted-project
           cp -a extracted-project/. .
           rm -rf extracted-project
           test -f settings.gradle
